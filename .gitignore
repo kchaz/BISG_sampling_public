@@ -59,7 +59,3 @@ rsconnect/
 *.csv
 *.docx
 *Shortcut.lnk
-
-deprecated/
-results/
-simulated_data/
